@@ -5,6 +5,7 @@
   <p>A personal digital memory jar for collecting, organizing and revisiting life's precious moments.</p>
   <p>
     <a href="https://github.com/xiaotianlin717-del/MemoryJar"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-MemoryJar-526d57?logo=github"></a>
+    <a href="https://github.com/xiaotianlin717-del/MemoryJar/releases/tag/v1.0.0"><img alt="Release" src="https://img.shields.io/badge/Release-v1.0.0-788d79"></a>
     <img alt="Next.js" src="https://img.shields.io/badge/Next.js-16.5.3-black?logo=next.js">
     <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-5.x-3178C6?logo=typescript">
     <img alt="License" src="https://img.shields.io/badge/License-MIT-788d79.svg">
@@ -150,6 +151,7 @@ The project is released under the [MIT License](LICENSE). Third-party notices an
 
 - Author: [Pintian Lin · GitHub](https://github.com/xiaotianlin717-del)
 - Source: [github.com/xiaotianlin717-del/MemoryJar](https://github.com/xiaotianlin717-del/MemoryJar)
+- Release: [v1.0.0 · local-first prototype](https://github.com/xiaotianlin717-del/MemoryJar/releases/tag/v1.0.0)
 - CSDN article drafts and actual publication status: [article index](docs/csdn/README.md).
 
 ---
